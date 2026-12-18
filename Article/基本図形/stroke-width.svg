@@ -1,0 +1,5 @@
+<svg viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg">
+    <line x1="15" y1="20" x2="105" y2="20" stroke="black" stroke-width="1" />
+    <line x1="15" y1="45" x2="105" y2="45" stroke="black" stroke-width="4" />
+    <line x1="15" y1="70" x2="105" y2="70" stroke="black" stroke-width="10" />
+</svg>

@@ -1,0 +1,9 @@
+<svg viewBox="0 0 120 110" xmlns="http://www.w3.org/2000/svg">
+    <!-- 座標を中心に上下へ半分ずつ（各10）広がる -->
+    <line x1="20" y1="25" x2="100" y2="25" stroke="black" stroke-width="20" stroke-opacity="0.3" />
+    <line x1="20" y1="25" x2="100" y2="25" stroke="red" stroke-width="0.5" />
+
+    <!-- 図形の枠でも境界座標を中心に内側・外側へ半分ずつ広がる -->
+    <rect x="25" y="60" width="70" height="30" fill="none" stroke="black" stroke-width="12" stroke-opacity="0.3" />
+    <rect x="25" y="60" width="70" height="30" fill="none" stroke="red" stroke-width="0.5" />
+</svg>

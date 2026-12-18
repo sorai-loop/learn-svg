@@ -1,0 +1,8 @@
+<svg viewBox="0 0 200 70" xmlns="http://www.w3.org/2000/svg">
+    <!-- rx, ry が最大値未満 -->
+    <rect x="10" y="10" width="50" height="50" rx="10" ry="10" fill="black" />
+    <!-- width=50, height=50 に対する有効な最大値 (25) -->
+    <rect x="75" y="10" width="50" height="50" rx="25" ry="25" fill="black" />
+    <!-- 最大値 (25) を超える値を指定しても 25 と同じ描画になる -->
+    <rect x="140" y="10" width="50" height="50" rx="40" ry="40" fill="black" />
+</svg>

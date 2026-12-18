@@ -1,0 +1,5 @@
+<svg viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg">
+    <!-- fill="none" を指定しないと、デフォルトの fill="black" で内側が塗りつぶされる -->
+    <polyline stroke="black" stroke-width="2"
+        points="15,75 40,25 65,75 90,25 105,60" />
+</svg>
