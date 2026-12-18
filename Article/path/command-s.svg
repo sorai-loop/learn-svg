@@ -1,0 +1,28 @@
+<svg viewBox="0 0 220 100" xmlns="http://www.w3.org/2000/svg">
+    <!-- 明示的に指定した制御線 -->
+    <g stroke="red" stroke-width="0.8">
+        <line x1="15" y1="50" x2="35" y2="15" />
+        <line x1="110" y1="50" x2="75" y2="15" />
+        <line x1="205" y1="50" x2="185" y2="85" />
+    </g>
+    <!-- S により直前の制御線の対向として自動補完される制御線 -->
+    <line x1="110" y1="50" x2="145" y2="85" stroke="#4a90d9" stroke-width="0.8" stroke-dasharray="3 2" />
+
+    <!-- C と S で滑らかに繋いだ3次ベジエ曲線 -->
+    <path d="M 15 50 C 35 15, 75 15, 110 50 S 185 85, 205 50" fill="none" stroke="black" stroke-width="2.5" />
+
+    <!-- 明示的に指定した制御点 -->
+    <g fill="red">
+        <circle cx="35" cy="15" r="2.5" />
+        <circle cx="75" cy="15" r="2.5" />
+        <circle cx="185" cy="85" r="2.5" />
+    </g>
+    <!-- 自動補完される対称制御点 -->
+    <circle cx="145" cy="85" r="2.5" fill="none" stroke="#4a90d9" stroke-width="1.2" />
+    <!-- 始点・接続点・終点 -->
+    <g fill="black">
+        <circle cx="15" cy="50" r="2.5" />
+        <circle cx="110" cy="50" r="2.5" />
+        <circle cx="205" cy="50" r="2.5" />
+    </g>
+</svg>

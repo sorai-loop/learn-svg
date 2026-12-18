@@ -1,0 +1,29 @@
+<svg viewBox="0 0 200 90" xmlns="http://www.w3.org/2000/svg">
+    <!-- 候補となる2つの円のガイド -->
+    <g fill="none" stroke="lightgray" stroke-width="1" stroke-dasharray="2 2">
+        <!-- 左: sweep-flag=0 -->
+        <circle cx="50" cy="29" r="20" />
+        <circle cx="50" cy="61" r="20" />
+        <!-- 右: sweep-flag=1 -->
+        <circle cx="150" cy="29" r="20" />
+        <circle cx="150" cy="61" r="20" />
+    </g>
+
+    <!-- sweep-flag の比較（large-arc-flag=1 固定、始点→終点は左から右） -->
+    <g fill="none" stroke="black" stroke-width="2.5">
+        <!-- sweep-flag=0（反時計回り） -->
+        <path d="M 38 45 A 20 20 0 1 0 62 45" />
+        <!-- sweep-flag=1（時計回り） -->
+        <path d="M 138 45 A 20 20 0 1 1 162 45" />
+    </g>
+
+    <!-- 始点（赤）と終点（黒） -->
+    <g fill="red">
+        <circle cx="38" cy="45" r="2.2" />
+        <circle cx="138" cy="45" r="2.2" />
+    </g>
+    <g fill="black">
+        <circle cx="62" cy="45" r="2.2" />
+        <circle cx="162" cy="45" r="2.2" />
+    </g>
+</svg>

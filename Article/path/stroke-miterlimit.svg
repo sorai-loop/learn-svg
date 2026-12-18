@@ -1,0 +1,20 @@
+<svg viewBox="0 0 140 100" xmlns="http://www.w3.org/2000/svg">
+    <!-- 上限が大きいので鋭角のまま尖る -->
+    <path
+        d="M 20 85 L 35 20 L 50 85"
+        fill="none"
+        stroke="black"
+        stroke-width="8"
+        stroke-linejoin="miter"
+        stroke-miterlimit="10"
+    />
+    <!-- デフォルトを超えているため自動でbevelに切り替わる -->
+    <path
+        d="M 90 85 L 105 20 L 120 85"
+        fill="none"
+        stroke="black"
+        stroke-width="8"
+        stroke-linejoin="miter"
+        stroke-miterlimit="4"
+    />
+</svg>

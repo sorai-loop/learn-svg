@@ -1,0 +1,6 @@
+<svg viewBox="0 0 160 80" xmlns="http://www.w3.org/2000/svg">
+    <!-- z を使わずに始点へ戻すと、始点の角がうまく重ならない -->
+    <path d="M 15 15 L 65 15 v 50 h -50 v -50" fill="none" stroke="black" stroke-width="8" />
+    <!-- z を使って図形を閉じると、角がきれいに繋がる -->
+    <path d="M 95 15 L 145 15 v 50 h -50 z" fill="none" stroke="black" stroke-width="8" />
+</svg>

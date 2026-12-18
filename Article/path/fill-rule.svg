@@ -1,0 +1,14 @@
+<svg viewBox="0 0 140 70" xmlns="http://www.w3.org/2000/svg">
+    <!-- nonzero -->
+    <path
+        d="M 10 10 H 60 V 60 H 10 Z M 25 25 H 45 V 45 H 25 Z"
+        fill="black"
+        fill-rule="nonzero"
+    />
+    <!-- evenodd -->
+    <path
+        d="M 80 10 H 130 V 60 H 80 Z M 95 25 H 115 V 45 H 95 Z"
+        fill="black"
+        fill-rule="evenodd"
+    />
+</svg>

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 140 100" xmlns="http://www.w3.org/2000/svg">
+    <!-- 制御点へのガイド線 -->
+    <g stroke="red" stroke-width="0.8">
+        <line x1="15" y1="80" x2="70" y2="15" />
+        <line x1="70" y1="15" x2="125" y2="80" />
+    </g>
+
+    <!-- 2次ベジエ曲線 -->
+    <path d="M 15 80 Q 70 15, 125 80" fill="none" stroke="black" stroke-width="2.5" />
+
+    <!-- 制御点 -->
+    <circle cx="70" cy="15" r="2.5" fill="red" />
+    <!-- 始点・終点 -->
+    <g fill="black">
+        <circle cx="15" cy="80" r="2.5" />
+        <circle cx="125" cy="80" r="2.5" />
+    </g>
+</svg>
